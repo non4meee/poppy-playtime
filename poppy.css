@@ -1,0 +1,218 @@
+body {
+    background-color: #0d0d0d;
+    color: white;
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-weight: bold;
+}
+
+.header-poppyTime {
+    width: 100%;
+    max-width: 800px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+img {
+    width: 50px;
+    height: 50px;
+}
+
+a {
+    color: white;
+    padding: 10px;
+    font-size: 18px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #f1c40f;
+}
+
+.buy-btn {
+    background-color: #c0392b;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    max-width: 800px;
+}
+
+.hero h1 {
+    font-size: 80px;
+    color: #d4f10a;
+    letter-spacing: 5px;
+    text-shadow: 2px 2px 0px rgba(0,0,0,0.5);
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.4;
+    margin: 20px 0;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.btn {
+    padding: 15px 30px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-blue {
+    background-color: #004cff;
+    color: white;
+    border: 2px solid #ffffff;
+    box-shadow: 0 0 10px rgba(0, 76, 255, 0.5);
+}
+
+.btn-outline-red {
+    background-color: transparent;
+    color: white;
+    border: 2px solid #ff4d4d;
+}
+
+.grabpack-section {
+    display: flex;
+    max-width: 1000px;
+    width: 100%;
+    padding: 50px 40px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.grabpack-text {
+    max-width: 500px;
+}
+
+.grabpack-visual {
+    display: flex;
+    gap: 20px;
+}
+
+.IMG-GRADPACK{
+    width: 300px;
+    height: 300px;
+}
+
+.dialog{
+    display: flex;
+    border: 2px solid #595959;
+}
+.div1 h2, .div2 h2{
+    color: #d4f10a;
+}
+.div3{
+    padding: 30px 50px;
+}
+
+.blue-text{
+    color: #004cff;
+}
+
+.red-text{
+    color:  red;
+}
+
+.purple-text{
+    color: purple;
+} 
+
+.grabpack-text h2{
+    color: red;
+    font-size: 4rem;
+}
+
+.act1{
+    display: flex;
+    flex-direction: column;
+    border:2px solid #595959;
+}
+
+.act2{
+    display: flex;
+    flex-direction: column;
+    border: 2px solid #595959;
+}
+
+.chronology-of-horror{
+    display: flex;
+    flex-direction: column;
+    max-width: 1400px;
+}
+
+.neact{
+    display: flex;
+    gap: 35px;
+}
+
+.chronology{
+    display: flex;
+    margin: 0px auto;
+    max-width: 1000px;
+    padding: 30px 50px;
+}
+
+.kusok1{
+    display: flex;
+  flex-direction: column;
+}
+
+.kusok2{
+    display: flex;
+    flex-direction: column;
+
+}
+
+.kusok3{
+    display: flex;
+   flex-direction: column;
+}
+
+.box{
+    display: flex;
+    gap: 50px;
+}
+
+.footer{
+     display: flex;
+    margin: 0px auto;
+    max-width: 1000px;
+    padding: 30px 50px;
+}
+
+form{
+display: flex;
+flex-direction: row;
+}
+
+ul{
+    list-style-type: none;
+    padding-left: 0px;
+    margin: 0px;
+}
+
+.kusok2 h2,.kusok3 h2{
+    color: #d4f10a;
+}
+
+.kusok1 h2{
+    color: #004cff;
+}

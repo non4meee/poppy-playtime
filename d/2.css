@@ -1,0 +1,239 @@
+/* Базовые стили */
+:root {
+    --primary-color: #4682B4; /* Стальной синий */
+    --secondary-color: #5F9EA0; /* Соломенный синий */
+    --accent-color: #DAA520; /* Золотистый */
+    --dark-text-color: #333;
+    --light-text-color: #f0f0f0;
+    --background-color: #f4f7f6; /* Светлый фон */
+    --card-background: #ffffff;
+    --border-color: #ccc;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--background-color);
+    color: var(--dark-text-color);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+h1 {
+    font-family: 'Oswald', sans-serif;
+    color: var(--primary-color);
+    font-size: 2.8em;
+    margin-bottom: 15px;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+h2 {
+    font-family: 'Oswald', sans-serif;
+    color: var(--secondary-color);
+    font-size: 1.8em;
+    margin-bottom: 20px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+p {
+    font-size: 1.1em;
+    text-align: center;
+    color: #555;
+}
+
+a {
+    color: var(--primary-color);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--accent-color);
+}
+
+/* Header */
+.form-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.logo {
+    height: 60px;
+    margin-bottom: 15px;
+    /* Если у вас есть настоящее лого, настройте его здесь */
+}
+
+/* Форма */
+.contact-form-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+.form-wrapper {
+    flex: 1;
+    min-width: 300px;
+    background-color: var(--card-background);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: var(--dark-text-color);
+}
+
+.form-group input[type="text"],
+.form-group input[type="tel"],
+.form-group input[type="email"],
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    font-size: 1em;
+    box-sizing: border-box; /* Важно для правильного расчета ширины */
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-group input[type="text"]:focus,
+.form-group input[type="tel"]:focus,
+.form-group input[type="email"]:focus,
+.form-group textarea:focus {
+    border-color: var(--primary-color);box-shadow: 0 0 5px rgba(70, 130, 180, 0.3); /* Эффект при фокусе */
+    outline: none;
+}
+
+textarea {
+    resize: vertical; /* Разрешаем изменять размер по вертикали */
+}
+
+.btn-submit {
+    display: block;
+    width: 100%;
+    padding: 15px 25px;
+    background-color: var(--primary-color);
+    color: var(--light-text-color);
+    border: none;
+    border-radius: 5px;
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.2em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-submit:hover {
+    background-color: var(--secondary-color);
+    transform: translateY(-3px);
+}
+
+/* Информационный блок */
+.contact-info-section {
+    flex: 1;
+    min-width: 280px;
+    background-color: var(--primary-color);
+    color: var(--light-text-color);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.contact-info-section h2 {
+    color: var(--light-text-color);
+    margin-bottom: 30px;
+    border-bottom: 1px solid var(--accent-color);
+    padding-bottom: 10px;
+}
+
+.contact-item {
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px; /* Расстояние между иконкой и текстом */
+}
+
+.contact-item p {
+    text-align: left;
+    margin: 0;
+    color: var(--light-text-color);
+    font-size: 1.1em;
+}
+
+.contact-item a {
+    color: var(--light-text-color);
+    font-weight: 600;
+    font-size: 1.1em;
+}
+
+.contact-item a:hover {
+    color: var(--accent-color);
+}
+
+.contact-item .icon {
+    font-size: 1.8em; /* Размер иконок */
+    color: var(--accent-color);
+    flex-shrink: 0; /* Чтобы иконка не сжималась */
+}
+
+
+/* Footer */
+.main-footer {
+    text-align: center;
+    padding: 25px 0;
+    margin-top: 40px;
+    background-color: #e0e0e0; /* Цвет футера */
+    font-size: 0.9em;
+    color: #777;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2.2em;
+    }
+    .form-header p {
+        font-size: 1em;
+    }
+
+    .contact-form-section {
+        flex-direction: column;
+    }
+
+    .form-wrapper, .contact-info-section {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .contact-item {
+        flex-direction: column;
+        gap: 8px;
+        margin-bottom: 20px;
+    }
+    .contact-item p, .contact-item a {
+        text-align: center;
+    }
+    .contact-item .icon {
+        font-size: 1.5em;
+    }
+}

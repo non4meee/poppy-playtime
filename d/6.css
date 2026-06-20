@@ -1,0 +1,224 @@
+:root {
+    --main-blue: #0056b3;
+    --dark-blue: #003d80;
+    --accent: #00d4ff;
+    --text-main: #2c3e50;
+    --glass-bg: #ffffff;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat', sans-serif;
+    background: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.main-wrapper {
+    width: 100%;
+    max-width: 1100px;
+    padding: 20px;
+}
+
+/* Основной прямоугольник */
+.contact-rectangle {
+    display: flex;
+    background: var(--glass-bg);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+    border: 1px solid #e1e8ed;
+}
+
+/* Левая синяя часть */
+.rect-header {
+    flex: 1;
+    background: var(--main-blue);
+    padding: 60px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.logo-small {
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+    opacity: 0.8;
+}
+
+.rect-header h2 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 2.5rem;
+    margin: 0 0 20px 0;
+    line-height: 1.2;
+}
+
+.dot { color: var(--accent); }
+
+.rect-header p {
+    font-size: 1rem;
+    opacity: 0.9;
+    margin-bottom: 40px;
+    font-weight: 300;
+}
+
+/* Соцсети */
+.social-icons {
+    display: flex;
+    gap: 20px;
+}
+
+.social-icons a {
+    color: white;
+    font-size: 1.5rem;
+    transition: 0.3s;
+    opacity: 0.7;
+}
+
+.social-icons a:hover {
+    opacity: 1;
+    transform: translateY(-3px);
+    color: var(--accent);
+}
+
+/* Правая белая часть */
+.rect-content {
+    flex: 1.2;
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 40px;
+    background: white;
+}
+
+.info-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+}
+
+.icon-box {
+    width: 50px;
+    height: 50px;
+    background: #f0f7ff;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--main-blue);
+    font-size: 1.3rem;
+    flex-shrink: 0;
+    transition: 0.3s;
+}
+
+.info-row:hover .icon-box {
+    background: var(--main-blue);
+    color: white;
+    transform: rotate(-10deg);
+}
+
+.text-box span {
+    display: block;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #888;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.text-box a, .text-box p {
+    margin: 0;
+    font-size: 1.2rem;
+    color: var(--text-main);
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.text-box a:hover {
+    color: var(--main-blue);
+}
+
+/* Адаптивность для мобилок */
+@media (max-width: 900px) {
+    .contact-rectangle {
+        flex-direction: column;
+    }
+    .rect-header, .rect-content {
+        padding: 40px;
+    }
+}
+:root {
+    --brand-dark: #1e293b;   /* Глубокий синий (Крепость) */
+    --brand-blue: #0ea5e9;   /* Яркий голубой (Стекло) */
+    --text-main: #334155;    /* Основной текст */
+    --text-muted: #64748b;   /* Подписи */
+    --bg-light: #f1f5f9;     /* Фон страницы */
+}
+
+/* Общий прямоугольник */
+.contact-container {
+    display: flex;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05); /* Мягкая тень */
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+/* Левая часть (Акцентная) */
+.left-side {
+    background: var(--brand-dark); /* Темный цвет вместо голубого */
+    color: white;
+    padding: 40px;
+    flex: 1;
+}
+
+.left-side h2 {
+    color: white;
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.left-side p {
+    color: #94a3b8; /* Приглушенный текст */
+}
+
+/* Правая часть (Информационная) */
+.right-side {
+    padding: 40px;
+    flex: 1.5;
+    background: white;
+}
+
+/* Стили для иконок */
+.contact-item i {
+    color: var(--brand-blue); /* Яркая иконка */
+    font-size: 1.5rem;
+    margin-right: 15px;
+    width: 30px;
+    text-align: center;
+}
+
+.contact-label {
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.contact-value {
+    color: var(--brand-dark);
+    font-size: 1.2rem;
+    font-weight: 700;
+}

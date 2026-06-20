@@ -1,0 +1,235 @@
+/* Базовые стили */
+:root {
+    --primary-color: #1E3A8A; /* Темно-синий, более глубокий */
+    --secondary-color: #2563EB; /* Яркий синий */
+    --accent-color: #F59E0B; /* Оранжевый/Золотой акцент */
+    --dark-text-color: #1F2937; /* Темно-серый для текста */
+    --light-text-color: #ffffff; /* Белый для акцентов */
+    --background-color: #F3F4F6; /* Светло-серый фон */
+    --card-background: #ffffff;
+    --border-color: #D1D5DB; /* Светло-серый граница */
+    --footer-bg: #374151; /* Темно-серый футер */
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--background-color);
+    color: var(--dark-text-color);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+h1 {
+    font-family: 'Oswald', sans-serif;
+    color: var(--primary-color);
+    font-size: 3em;
+    margin-bottom: 15px;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-weight: 600;
+}
+
+h2 {
+    font-family: 'Oswald', sans-serif;
+    color: var(--secondary-color);
+    font-size: 2em;
+    margin-bottom: 30px;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.3em;
+    margin-bottom: 5px;
+    color: var(--light-text-color); /* Белый для заголовков в синем блоке */
+    font-weight: 600;
+}
+
+p {
+    font-size: 1.1em;
+    color: #6B7280; /* Более мягкий серый */
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+a {
+    color: var(--secondary-color); /* Синий для ссылок */
+    text-decoration: none;
+    transition: color 0.3s ease, text-decoration 0.3s ease;
+}
+
+a:hover {
+    color: var(--accent-color); /* Золотой при наведении */
+    text-decoration: underline;
+}
+
+/* Header */
+.page-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.logo {
+    height: 70px; /* Немного крупнее */
+    margin-bottom: 20px;
+}
+
+/* Основной блок контактов */
+.direct-contact-section {
+    background-color: var(--primary-color); /* Темно-синий фон */
+    color: var(--light-text-color);
+    padding: 50px 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(30, 58, 138, 0.2); /* Более выраженная тень */
+    margin-bottom: 50px;
+}
+
+.contact-block {
+    display: flex;
+    justify-content: space-around; /* Распределить элементы */
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    text-align: left;flex: 1; /* Чтобы элементы заняли доступное пространство */
+    min-width: 250px; /* Минимальная ширина для каждого блока */
+    gap: 20px;
+}
+
+.contact-item .icon {
+    font-size: 2.5em; /* Крупные иконки */
+    color: var(--accent-color); /* Золотой акцент для иконок */
+    flex-shrink: 0;
+}
+
+.contact-details {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-details h3 {
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: var(--light-text-color);
+}
+
+.contact-details a,
+.contact-details p {
+    font-size: 1.3em; /* Крупнее для прямых контактов */
+    color: var(--light-text-color);
+    font-weight: 600; /* Жирный шрифт для контактов */
+}
+
+.contact-details a:hover {
+    color: var(--accent-color);
+}
+
+/* Блок "Почему выбирают" */
+.why-choose-us {
+    text-align: center;
+    padding-top: 30px;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.feature-item {
+    background-color: var(--card-background);
+    padding: 30px 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.icon-feature {
+    font-size: 2.5em;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+.feature-item h3 {
+    font-size: 1.3em;
+    color: var(--dark-text-color);
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.feature-item p {
+    font-size: 1em;
+    color: #6B7280;
+    margin-bottom: 0;
+}
+
+/* Footer */
+.main-footer {
+    text-align: center;
+    padding: 30px 0;
+    margin-top: 60px;
+    background-color: var(--footer-bg);
+    font-size: 0.9em;
+    color: #9CA3AF; /* Светло-серый для футера */
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2.5em;
+    }
+    h2 {
+        font-size: 1.8em;
+    }
+
+    .direct-contact-section {
+        padding: 40px 20px;
+    }
+
+    .contact-block {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contact-item {
+        flex-direction: column;
+        min-width: unset;
+        width: 100%;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+    .contact-item .icon {
+        font-size: 2em;
+        margin-bottom: 10px;
+    }
+    .contact-details h3 {
+        font-size: 1.1em;
+    }
+    .contact-details a, .contact-details p {
+        font-size: 1.2em;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr; /* Столбец на мобильных */
+    }
+}

@@ -1,0 +1,125 @@
+/* Обнуление стилей */
+• {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: #fff;
+}
+
+/* Основная секция с фоном */
+.partner-section {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* Замените URL на ваше реальное фото остекления */
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+                url('https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&q=80&w=2070') no-repeat center center/cover;
+    padding: 20px;
+}
+
+/* Стеклянная карточка */
+.glass-card {
+    max-width: 800px;
+    background: rgba(255, 255, 255, 0.1); /* Полупрозрачный белый */
+    backdrop-filter: blur(15px); /* Эффект размытия фона */
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.2); /* Тонкая рамка */
+    border-radius: 20px;
+    padding: 50px;
+    text-align: center;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.3);
+}
+
+/* Заголовок */
+.title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    line-height: 1.2;
+}
+
+/* Текстовый блок */
+.content p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    color: rgba(255, 255, 255, 0.9);
+    font-weight: 300;
+}
+
+/* Плашка с вознаграждением */
+.reward-badge {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 15px 30px;
+    border-radius: 50px;
+    margin: 20px 0;
+    font-size: 1.2rem;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.reward-badge span {
+    font-weight: 700;
+    color: #4db8ff; /* Голубой акцент вместо золотого */
+}
+
+/* Блок партнеров */
+.partners-block {
+    margin: 30px 0;
+}
+
+.partners-block h3 {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.6);
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+.partners-block p {
+    font-size: 0.95rem;
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* Кнопка */
+.cta-button {
+    display: inline-block;
+    background: #007aff; /* Глубокий синий (Apple style) */
+    color: #fff;
+    text-decoration: none;
+    padding: 18px 40px;
+    border-radius: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    margin-top: 20px;
+}
+
+.cta-button:hover {
+    background: #005ecb;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* Адаптивность для мобилок */
+max-width: 600px {
+    .glass-card {
+        padding: 30px 20px;
+    }
+    .title {
+        font-size: 1.6rem;
+    }
+    .cta-button {
+        width: 100%;
+    }
+}

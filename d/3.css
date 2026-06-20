@@ -1,0 +1,227 @@
+/* Базовые стили */
+:root {
+    --bg-light-grey: #F8FAFC; /* Очень светлый серый, почти белый */
+    --text-dark-grey: #1E293B; /* Темно-серый для основного текста */
+    --text-accent-blue: #0891B2; /* Бирюзовый акцент */
+    --text-accent-purple: #6D28D9; /* Фиолетовый акцент */
+    --card-bg-hover: #EFF6FF; /* Светло-голубой при наведении */
+    --border-light: #E2E8F0; /* Светло-серый граница */
+    --footer-bg: #1E293B; /* Темно-серый футер */
+    --icon-color: #0891B2; /* Бирюзовый для иконок */
+    --icon-bg-shadow: rgba(8, 145, 178, 0.2); /* Тень иконки */
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-light-grey);
+    color: var(--text-dark-grey);
+    line-height: 1.7;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+h1 {
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-accent-purple);
+    font-size: 3.5em;
+    margin-bottom: 15px;
+    text-align: center;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+h2 {
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-dark-grey);
+    font-size: 2em;
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: 600;
+}
+
+h3 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.4em;
+    color: var(--text-accent-blue);
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+p {
+    font-size: 1.1em;
+    color: #475569; /* Немного темнее обычного серого */
+    text-align: center;
+}
+
+a {
+    color: var(--text-accent-blue);
+    text-decoration: none;
+    transition: color 0.3s ease, text-decoration 0.3s ease;
+}
+
+a:hover {
+    color: var(--text-accent-purple);
+    text-decoration: underline;
+}
+
+/* Header */
+.page-header {
+    padding: 30px 0;
+    text-align: center;
+}
+
+.logo {
+    height: 50px;
+    margin-bottom: 15px;
+}
+
+/* Contact Preview Section */
+.contact-preview-section {
+    padding: 60px 0;
+    text-align: center;
+}
+
+.preview-text h2 {
+    margin-bottom: 10px;
+}
+
+.preview-text p {
+    font-size: 1.15em;
+    font-weight: 300;
+    color: #64748B;
+}
+
+/* Contact Cards */
+.contact-cards-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+    padding: 20px 0;
+}
+
+.contact-card {
+    background-color: var(--card-bg-hover); /* Светло-голубой */
+    border-radius: 12px;
+    padding: 30px 25px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 280px; /* Для единообразия */
+    justify-content: center;
+    cursor: pointer; /* Показываем, что это интерактивный элемент */
+}
+
+.contact-card:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+    background-color: var(--text-accent-blue); /* Меняем фон на акцентный */
+}
+
+.contact-card:hover h3,
+.contact-card:hover p {
+    color: var(--text-light); /* Белый текст на акцентном фоне */
+}
+
+.contact-card:hover .card-icon-wrapper {
+    background-color: var(--text-accent-purple); /* Фиолетовый фон иконки при наведении */
+    box-shadow: 0 0 20px rgba(109, 40, 217, 0.4);
+}
+
+.card-icon-wrapper {
+    width: 80px;
+    height: 80px;
+    background-color: var(--icon-bg-shadow); /* Тенистая подложка */
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-icon-wrapper .fas {
+    font-size: 2.5em;
+    color: var(--icon-color); /* Бирюзовый */
+    transition: color 0.3s ease;
+}
+
+.contact-card:hover .card-icon-wrapper .fas {
+    color: var(--light-text-color); /* Белый для иконки */
+}
+
+.contact-card h3 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.contact-card p {
+    font-size: 1.1em;
+    font-weight: 400;
+    color: var(--text-dark-grey);
+    margin: 3px 0;
+}
+
+.contact-card:hover p {
+    color: var(--text-light);
+}
+
+/* Footer */
+.main-footer {
+    background-color: var(--footer-bg);
+    color: #CBD5E1; /* Светло-серый на темном фоне */
+    text-align: center;
+    padding: 30px 0;
+    margin-top: 60px;
+    font-size: 0.9em;
+}
+
+/* Адаптивность */
+@media (max-width: 992px) {
+    h1 {
+        font-size: 3em;
+    }
+    h2 {
+        font-size: 1.8em;
+    }
+    .contact-card {
+        min-height: 250px;
+    }
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2.5em;
+    }
+    h2 {
+        font-size: 1.7em;
+    }
+    .contact-preview-section {
+        padding: 40px 0;
+    }
+    .contact-cards-container {
+        grid-template-columns: 1fr; /* Один столбец на мобильных */
+    }
+    .contact-card {
+        min-height: unset;
+        height: auto;
+    }
+    .card-icon-wrapper {
+        width: 70px;
+        height: 70px;
+    }
+    .card-icon-wrapper .fas {
+        font-size: 2em;
+    }
+    .contact-card h3 {
+        font-size: 1.3em;
+    }
+}
